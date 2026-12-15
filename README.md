@@ -6,7 +6,9 @@ Turnstile is a gate in front of a sponsor vault. A user signs a transaction, the
 
 Built for the **Pharos "Build Gasless on Pharos"** developer challenge (Track 1 — Custom `willPay` Policy Contract).
 
-> Status: contracts compile, 32/32 Foundry tests pass, scripts are ready. The on-chain proof section below is filled by running `npm run prove -- --broadcast` with the organizer-issued A/B/C accounts (see [Evidence](#evidence)).
+> **On-chain proof:** [`SUBMISSION_PROOF.md`](./SUBMISSION_PROOF.md) (7 confirmed txs on Atlantic — identity/isolation, revert-still-charges-payer, direct self-paid `willPay`, and B control).  
+> **Deployed Turnstile:** [`0xfb23A96CaBDf38d8C927bf4E96B3d8044dB339D0`](https://atlantic.pharosscan.xyz/address/0xfb23A96CaBDf38d8C927bf4E96B3d8044dB339D0) (Pharos Atlantic, chain 688689, **source verified**)  
+> **Tests:** 32/32 Foundry tests passing (`forge test -vv`)
 
 ---
 
@@ -270,12 +272,17 @@ The fee attribution is printed per tx and written into `SUBMISSION_PROOF.md`.
 
 ## Evidence
 
-After a broadcast run, the evidence lands here:
+The on-chain proof is already included:
 
 - [`SUBMISSION_PROOF.md`](./SUBMISSION_PROOF.md) — human-readable proof (tx hashes, explorer links, fee attribution)
 - [`evidence/proof-latest.json`](./evidence/proof-latest.json) — machine-readable
 
-> If you're reviewing this repo before the on-chain run: the contract tests (`forge test -vv`) and the offline selfcheck (`npm run selfcheck`) are reproducible without any private keys. The on-chain proof is produced by running `npm run prove -- --broadcast` with the registered A/B/C accounts.
+It was produced with `npm run prove -- --broadcast` against the organizer-funded `ChallengeSponsor` using the assigned cohort_137 A/B/C accounts. Anyone can re-run the contract tests and offline checks without keys:
+
+```bash
+npm run selfcheck
+forge test -vv
+```
 
 ## Design decisions (and tradeoffs)
 

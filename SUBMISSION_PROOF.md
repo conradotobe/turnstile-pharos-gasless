@@ -134,7 +134,7 @@ Fee attribution is based on: tx type (`0x53` vs legacy), receipt status, `gasUse
 
 ## Turnstile (this submission) — deployed policy
 
-- Contract: `0xfb23A96CaBDf38d8C927bf4E96B3d8044dB339D0` (Pharos Atlantic, chain 688689)
+- Contract: `0xfb23A96CaBDf38d8C927bf4E96B3d8044dB339D0` (Pharos Atlantic, chain 688689, **source verified**)
 - Explorer: https://atlantic.pharosscan.xyz/address/0xfb23A96CaBDf38d8C927bf4E96B3d8044dB339D0
 - Deployer/owner: `0xD11752ba106B6ADBa6E6d90a19049E332A06Dc62`
 - Config: `ReferenceApp.run(uint256)` allowlisted (`0xa444f5e9`), vault maxGasPrice set to 10 gwei, unpaused.
