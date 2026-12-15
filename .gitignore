@@ -22,3 +22,4 @@ node_modules/
 # self-proof ephemeral accounts (contain private keys)
 evidence/self-accounts.json
 evidence/self-proof-*.json
+lib/
