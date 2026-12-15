@@ -1,0 +1,14 @@
+{
+  "turnstile": "0xfb23A96CaBDf38d8C927bf4E96B3d8044dB339D0",
+  "deployer": "0xD11752ba106B6ADBa6E6d90a19049E332A06Dc62",
+  "deployedAt": "2026-12-14T14:29:27.880Z",
+  "txHash": "0x612db62dbc92571da5016e4948d2d57e4772dd43ee74ea3e82240a87b2cbf409",
+  "constructor": {
+    "registry": "0x6971878d08a820dcd2ac83a879752788ade4f6c5",
+    "operator": "0xD11752ba106B6ADBa6E6d90a19049E332A06Dc62",
+    "maxGasLimitPerTx": "300000",
+    "maxFeePerGasCap": "20000000000",
+    "maxTxPerSender": 10,
+    "allowValue": false
+  }
+}

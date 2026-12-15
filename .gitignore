@@ -1,0 +1,24 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# foundry
+cache/
+out/
+broadcast/
+
+# node
+node_modules/
+
+# os/editor
+.DS_Store
+*.swp
+*.swo
+
+# local scratch
+.tmp/
+
+# self-proof ephemeral accounts (contain private keys)
+evidence/self-accounts.json
+evidence/self-proof-*.json

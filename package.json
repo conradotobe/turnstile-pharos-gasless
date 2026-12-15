@@ -1,0 +1,21 @@
+{
+  "name": "turnstile-pharos-gasless",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turnstile — a reusable gas-sponsorship policy for Pharos Atlantic (type 0x53). Track 1: Build Gasless on Pharos.",
+  "type": "module",
+  "scripts": {
+    "selfcheck": "node scripts/selfcheck.mjs",
+    "preflight": "node scripts/preflight.mjs",
+    "deploy": "node scripts/deploy.mjs",
+    "configure": "node scripts/configure.mjs",
+    "prove": "node scripts/prove.mjs",
+    "prove:self": "node scripts/prove-self.mjs",
+    "inspect": "node scripts/inspect.mjs",
+    "demo": "node scripts/demo.mjs",
+    "test": "forge test -vv"
+  },
+  "dependencies": {
+    "ethers": "^6.13.4"
+  }
+}
